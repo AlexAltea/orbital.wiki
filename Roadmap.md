@@ -9,6 +9,8 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 - [x] Implemented SFlash access (read-only).
 - [ ] Implemented Liverpool GC/Starsha.
   - [x] Implemented IH ringbuffer.
+  - [x] Implemented Command Processor.
   - [ ] Processing SAMU commands.
-  - [ ] Process graphics FIFO commands with the Vulkan backend.
+  - [ ] Vulkan backend for GFX engine.
+- [x] Added PS4 HDD creation tool
 - [ ] ...
