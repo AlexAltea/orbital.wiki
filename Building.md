@@ -5,6 +5,8 @@
 2. Open MSYS2 and install the following dependencies:
     ```
     pacman -S git
+    pacman -S mingw-w64-x86_64-toolchain base-devel
+    pacman -S mingw-w64-x86_64-glib2 mingw64/mingw-w64-x86_64-SDL2
     ```
 
 3. Clone this repository and initialize its submodules:
