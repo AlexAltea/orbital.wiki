@@ -4,9 +4,17 @@
 
 2. Open MSYS2 and install the following dependencies:
     ```
-    pacman -S git
+    pacman -S git python2
     pacman -S mingw-w64-x86_64-toolchain base-devel
     pacman -S mingw-w64-x86_64-glib2 mingw64/mingw-w64-x86_64-SDL2
+    ```
+
+3. Add the following lines to `~/.bashrc`:
+    ```
+    alias python=/bin/python2
+    export PATH=$PATH:/mingw64/bin/
+    CPPFLAGS=-I/mingw64/include
+    LDFLAGS=-L/mingw64/lib
     ```
 
 3. Clone this repository and initialize its submodules:
