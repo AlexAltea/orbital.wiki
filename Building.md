@@ -4,9 +4,11 @@
 
 2. Open MSYS2 and install the following dependencies:
     ```
+    pacman -Syu
     pacman -S git python2
     pacman -S mingw-w64-x86_64-toolchain base-devel
-    pacman -S mingw-w64-x86_64-glib2 mingw64/mingw-w64-x86_64-SDL2
+    pacman -S mingw-w64-x86_64-glib2 mingw-w64-x86_64-gtk3
+    pacman -S mingw-w64-x86_64-vulkan mingw-w64-x86_64-SDL2
     ```
 
 3. Add the following lines to `~/.bashrc`:
