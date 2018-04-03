@@ -1,19 +1,42 @@
 The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 
-- [x] Implemented bootloader.
-- [x] Kernel debugging with symbols [[1]](https://github.com/AlexAltea/orbital/blob/master/tools/patch-sections-4xx.py).
-- [x] Successful kernel initialization on `hammer_time`.
-- [x] Emulating Aeolia's UART device (partial).
-- [x] Successful driver initialization.
-- [x] Adding Vulkan support to QEMU.
-- [x] Implemented SFlash access (read-only).
-- [ ] Implemented Liverpool GC/Starsha.
-  - [x] Implemented IH ringbuffer.
-  - [x] Implemented Command Processor.
-  - [ ] Processing SAMU commands.
-  - [ ] Vulkan backend for GFX engine.
+## Status
+
+- [ ] Kernel
+  - [x] Emulator survives `hammer_time`.
+  - [x] Emulator survives driver initialization.
+  - [ ] ...
+- [ ] Userspace.
+  - [ ] Emulator survives `/mini-syscore.elf`.
+
+## Tasks
+
+- [ ] Emulator.
+  - [x] Adding Vulkan support to QEMU.
+- [ ] Bootloader.
+  - [x] Added support for decrypted kernel images.
+  - [ ] Added support for encrypted kernel images.
+- [ ] Kernel
+  - [x] Kernel debugging with symbols [[1]](https://github.com/AlexAltea/orbital/blob/master/tools/patch-sections-4xx.py).
+- [ ] Hardware
+  - [x] Emulating Aeolia's UART interface.
+  - [x] Emulating Aeolia's SFlash interface. (partial).
+  - [ ] Implemented Liverpool GC/Starsha.
+    - [x] Implemented IH ringbuffer.
+    - [x] Implemented Command Processor.
+    - [ ] Processing SAMU commands (30% completed).
+    - [ ] Vulkan backend for GFX engine.
 - [ ] High-Level Emulation.
   - [ ] SBL ACMgr (0/? completed).
   - [ ] SBL AuthMgr (1/5 completed).
-- [x] Added PS4 HDD creation tool
-- [ ] ...
+- [ ] Virtualization.
+  - [ ] Added guest debugging to HAXM.
+  - [ ] Added `bextr` instruction to KVM.
+  - [ ] Added `bextr` instruction to HAXM.
+- [ ] Tools.
+  - [x] PS4 HDD creation tool.
+  - [ ] Dumper.
+    - [x] Released 5.00 payload
+    - [ ] Released 4.55 payload
+    - [ ] Released 5.00 exploit
+    - [ ] Released 4.55 exploit
