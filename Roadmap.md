@@ -26,6 +26,7 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
     - [x] Implemented Command Processor.
     - [ ] Processing SAMU commands (30% completed).
     - [ ] Vulkan backend for GFX engine.
+    - [ ] GCN-to-SPIRV translator.
 - [ ] High-Level Emulation.
   - [ ] SBL ACMgr (0/? completed).
   - [ ] SBL AuthMgr (1/5 completed).
