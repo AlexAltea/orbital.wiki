@@ -29,7 +29,7 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
     - [ ] GCN-to-SPIRV translator.
 - [ ] High-Level Emulation.
   - [ ] SBL ACMgr (0/? completed).
-  - [ ] SBL AuthMgr (1/5 completed).
+  - [ ] SBL AuthMgr (3/5 completed).
 - [ ] Virtualization.
   - [ ] Added guest debugging to HAXM.
   - [ ] Added `bextr` instruction to KVM.
