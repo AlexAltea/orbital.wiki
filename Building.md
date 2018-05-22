@@ -20,8 +20,9 @@
     ```
     export PATH=$PATH:/mingw64/bin/
     export WINSDK="/c/Program Files (x86)/Windows Kits/10"
-    CPPFLAGS="-I/mingw64/include -I$WINSDK/Include/10.0.17134.0/um/"
-    LDFLAGS="-L/mingw64/lib -L$WINSDK/Lib/10.0.17134.0/um/x64"
+    export WINSDKVER=10.0.17134.0
+    CPPFLAGS="-I/mingw64/include -I$WINSDK/Include/$WINSDKVER/um/"
+    LDFLAGS="-L/mingw64/lib -L$WINSDK/Lib/$WINSDKVER/um/x64"
     ```
 
 5. Clone this repository and initialize its submodules:
