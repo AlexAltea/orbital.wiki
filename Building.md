@@ -1,6 +1,6 @@
 ## Windows
 
-1. Install [MSYS2](https://www.msys2.org/).
+1. Install [MSYS2](https://www.msys2.org/) and the latest [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk).
 
 2. Open MSYS2 and install the following dependencies:
     ```
@@ -19,8 +19,9 @@
 4. Add the following lines to `~/.bashrc`:
     ```
     export PATH=$PATH:/mingw64/bin/
-    CPPFLAGS=-I/mingw64/include
-    LDFLAGS=-L/mingw64/lib
+    export WINSDK="/c/Program Files (x86)/Windows Kits/10"
+    CPPFLAGS="-I/mingw64/include -I$WINSDK/Include/10.0.17134.0/um/"
+    LDFLAGS="-L/mingw64/lib -L$WINSDK/Lib/10.0.17134.0/um/x64"
     ```
 
 5. Clone this repository and initialize its submodules:
