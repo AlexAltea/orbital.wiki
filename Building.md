@@ -9,11 +9,11 @@
     pacman -S mingw-w64-x86_64-toolchain base-devel
     pacman -S mingw-w64-x86_64-glib2 mingw-w64-x86_64-gtk3
     pacman -S mingw-w64-x86_64-vulkan mingw-w64-x86_64-SDL2
+    ln -s /usr/bin/python2 /usr/bin/python
     ```
 
 3. Add the following lines to `~/.bashrc`:
     ```
-    alias python=/bin/python2
     export PATH=$PATH:/mingw64/bin/
     CPPFLAGS=-I/mingw64/include
     LDFLAGS=-L/mingw64/lib
