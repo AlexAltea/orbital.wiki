@@ -14,15 +14,17 @@
 3. Run the following commands to setup a proper environment:
     ```
     ln -s /usr/bin/python2 /usr/bin/python
+    WINSDK="/c/Program Files (x86)/Windows Kits/10"
+    WINSDKVER=10.0.17134.0
+    cp "$WINSDK/Include/$WINSDKVER/um/"WinHv* /mingw64/include
+    cp "$WINSDK/Lib/$WINSDKVER/um/x64/"WinHv* /mingw64/lib
     ```
 
 4. Add the following lines to `~/.bashrc`:
     ```
     export PATH=$PATH:/mingw64/bin/
-    export WINSDK="/c/Program Files (x86)/Windows Kits/10"
-    export WINSDKVER=10.0.17134.0
-    CPPFLAGS="-I/mingw64/include -I$WINSDK/Include/$WINSDKVER/um/"
-    LDFLAGS="-L/mingw64/lib -L$WINSDK/Lib/$WINSDKVER/um/x64"
+    CPPFLAGS=-I/mingw64/include
+    LDFLAGS=-L/mingw64/lib
     ```
 
 5. Clone this repository and initialize its submodules:
