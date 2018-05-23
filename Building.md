@@ -12,7 +12,7 @@
     ```
 
 3. Run the following commands to setup a proper environment:
-    ```
+    ```bash
     # Prepare python
     ln -s /usr/bin/python2 /usr/bin/python
 
