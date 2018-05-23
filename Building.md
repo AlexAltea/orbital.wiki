@@ -13,7 +13,7 @@
 
 3. Run the following commands to setup a proper environment:
     ```bash
-    # Prepare python
+    # Prepare Python
     ln -s /usr/bin/python2 /usr/bin/python
 
     # Copy WHPX headers and libraries
