@@ -26,9 +26,10 @@ https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-20
 - Reversing: Secrets of Reverse Engineering (book):<br>
   https://www.amazon.com/dp/0764574817/
 
----
 
 ## Hardware
+
+These resources are specific to the PlayStation 4.
 
 ### CPU
 
