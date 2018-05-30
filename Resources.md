@@ -6,6 +6,8 @@ These resources are not necessarily related to the PlayStation 4 or emulation at
 
 - Computer Architecture: A Quantitative Approach, 4th Edition (book):<br>
   https://www.amazon.com/dp/0123704901/
+- Hacker's Delight (book):<br>
+  https://www.amazon.com/Hackers-Delight-2nd-Henry-Warren/dp/0321842685
 
 ### Virtualization
 
