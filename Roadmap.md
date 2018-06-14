@@ -33,7 +33,7 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 - [ ] Virtualization.
   - [ ] Added guest debugging to HAXM.
   - [ ] Added `bextr` instruction to KVM.
-  - [ ] Added `bextr` instruction to HAXM.
+  - [x] Added `bextr` instruction to HAXM.
 - [ ] Tools.
   - [x] PS4 HDD creation tool.
   - [ ] Dumper.
@@ -41,3 +41,9 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
     - [ ] Released 4.55 payload
     - [ ] Released 5.00 exploit
     - [ ] Released 4.55 exploit
+
+## Optimizations
+
+While these are not part of the roadmap, these are ideas worth experimenting with:
+
+- [ ] *Hypervisor*: During each VM-exit event, several functions are called to save/load the guest/host state. These functions are heavily dependent in the host features and thus contain lots of conditional branching, and in some hypervisor like HAXM even dozens of CPUID calls. Since these features stay constant, we could improve performance by JIT-compiling said functions to remove all conditional code and feature checks.
