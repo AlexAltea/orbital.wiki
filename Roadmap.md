@@ -46,4 +46,4 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 
 While these are not part of the roadmap, these are ideas worth experimenting with:
 
-- [ ] *Hypervisor*: During each VM-exit event, several functions are called to save/load the guest/host state. These functions are heavily dependent in the host features and thus contain lots of conditional branching, and in some hypervisor like HAXM even dozens of CPUID calls. Since these features stay constant, we could improve performance by JIT-compiling said functions to remove all conditional code and feature checks.
+- [ ] **Hypervisor**: During each VM-exit event, several functions are called to save/load the guest/host state. These functions are heavily dependent in the host features and thus contain lots of conditional branching, and in some hypervisor like HAXM even dozens of CPUID calls. Since these features stay constant, we could improve performance by JIT-compiling said functions to remove all conditional code and feature checks.
