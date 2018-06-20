@@ -31,8 +31,10 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [ ] SBL ACMgr (0/? completed).
   - [ ] SBL AuthMgr (3/5 completed).
 - [ ] Virtualization.
-  - [ ] Added guest debugging to HAXM.
-  - [ ] Added `bextr` instruction to KVM.
+  - [x] Added guest debugging to HAXM.
+  - [ ] Added AMD MSR support to HAXM (in progress).
+  - [ ] Added required CPU features support to HAXM (in progress).
+  - [x] Added `bextr` instruction to KVM.
   - [x] Added `bextr` instruction to HAXM.
 - [ ] Tools.
   - [x] PS4 HDD creation tool.
