@@ -6,7 +6,7 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [x] Emulator survives `hammer_time`.
   - [x] Emulator survives driver initialization.
   - [ ] ...
-- [x] Userspace.
+- [ ] Userspace.
   - [x] Emulator survives `/mini-syscore.elf`.
   - [ ] Emulator survives `/SceAvControl.elf`.
 
