@@ -6,8 +6,9 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [x] Emulator survives `hammer_time`.
   - [x] Emulator survives driver initialization.
   - [ ] ...
-- [ ] Userspace.
-  - [ ] Emulator survives `/mini-syscore.elf`.
+- [x] Userspace.
+  - [x] Emulator survives `/mini-syscore.elf`.
+  - [ ] Emulator survives `/SceAvControl.elf`.
 
 ## Tasks
 
@@ -32,10 +33,11 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [ ] SBL AuthMgr (3/5 completed).
 - [ ] Virtualization.
   - [x] Added guest debugging to HAXM.
-  - [ ] Added AMD MSR support to HAXM (in progress).
-  - [ ] Added required CPU features support to HAXM (in progress).
+  - [x] Added AMD MSR support to HAXM.
+  - [x] Added required CPU features support to HAXM.
   - [x] Added `bextr` instruction to KVM.
   - [x] Added `bextr` instruction to HAXM.
+  - [ ] Extended HAXM API for overriding MSR values and CPUID leaves.
 - [ ] Tools.
   - [x] PS4 HDD creation tool.
   - [ ] Dumper.
