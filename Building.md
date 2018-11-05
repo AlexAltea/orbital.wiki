@@ -9,6 +9,7 @@
     pacman -S mingw-w64-x86_64-toolchain base-devel
     pacman -S mingw-w64-x86_64-glib2 mingw-w64-x86_64-gtk3
     pacman -S mingw-w64-x86_64-vulkan mingw-w64-x86_64-SDL2
+    pacman -S mingw-w64-x86_64-libzip
     ```
 
 3. Run the following commands to setup a proper environment:
@@ -16,7 +17,7 @@
     # Prepare Python
     ln -s /usr/bin/python2 /usr/bin/python
 
-    # Copy WHPX headers and libraries
+    # Copy WHPX headers and libraries (only if you want to use WHPX!)
     WINSDK="/c/Program Files (x86)/Windows Kits/10"
     WINSDKVER=10.0.17134.0
     cp "$WINSDK/Include/$WINSDKVER/um/"WinHv* /mingw64/include
