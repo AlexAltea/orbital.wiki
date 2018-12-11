@@ -30,7 +30,7 @@
 
 4. Add the following lines to `~/.bashrc`:
     ```
-    export PATH=$PATH:/mingw64/bin/
+    export PATH=/mingw64/bin/:$PATH
     CPPFLAGS=-I/mingw64/include
     LDFLAGS=-L/mingw64/lib
     ```
