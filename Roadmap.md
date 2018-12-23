@@ -8,7 +8,8 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [ ] ...
 - [ ] Userspace.
   - [x] Emulator survives `/mini-syscore.elf`.
-  - [ ] Emulator survives `/SceAvControl.elf`.
+  - [x] Emulator survives `/SceAvControl.elf`.
+  - [ ] Emulator survives `/safemode.elf`.
 
 ## Tasks
 
@@ -43,7 +44,7 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [ ] Dumper.
     - [x] Released 5.00 payload
     - [ ] Released 4.55 payload
-    - [ ] Released 5.00 exploit
+    - [x] Released 5.00 exploit
     - [ ] Released 4.55 exploit
 
 ## Optimizations
@@ -51,3 +52,5 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 While these are not part of the roadmap, these are ideas worth experimenting with:
 
 - [ ] **Hypervisor**: During each VM-exit event, several functions are called to save/load the guest/host state. These functions are heavily dependent in the host features and thus contain lots of conditional branching, and in some hypervisor like HAXM even dozens of CPUID calls. Since these features stay constant, we could improve performance by JIT-compiling said functions to remove all conditional code and feature checks.
+
+- [ ] **GPU**: Sometimes the drivers dispatch INDIRECT_BUFFER and INDIRECT_BUFFER_CONST packets with size=1. The only packets that are 1-byte in size are PM4 type-2 packets, which means we could detect this head of time, and skip the INDIRECT_BUFFER* instruction, thus preventing wasting resources in mapping the buffer into host virtual memory.
