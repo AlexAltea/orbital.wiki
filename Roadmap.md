@@ -6,11 +6,12 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
   - [x] Emulator survives `hammer_time`.
   - [x] Emulator survives driver initialization.
   - [x] Emulator survives `start_init` (boots first userland process).
-- [x] Userspace.
+- [ ] Userspace.
   - [x] Emulator survives `/mini-syscore.elf`.
   - [x] Emulator survives `/SceAvControl.elf`.
   - [x] Emulator survives `/safemode.elf`.
-  - [ ] Emulator boots shell
+  - [ ] Emulator survives `/system/sys/SceSysCore.elf`.
+  - [ ] ...
 
 ## Tasks
 
