@@ -29,8 +29,8 @@ The following points refer to tests done with the PS4 5.00 kernel on Orbital.
     - [x] Implemented IH ringbuffer.
     - [x] Implemented Command Processor.
     - [ ] Processing SAMU commands (30% completed).
-    - [ ] Vulkan backend for GFX engine.
-    - [ ] GCN-to-SPIRV translator.
+    - [x] Vulkan backend for GFX engine (requires more work!).
+    - [x] GCN-to-SPIRV translator (requires more work!).
 - [ ] High-Level Emulation.
   - [ ] SBL ACMgr (0/? completed).
   - [ ] SBL AuthMgr (3/5 completed).
