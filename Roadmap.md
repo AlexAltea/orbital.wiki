@@ -1,4 +1,6 @@
-## [DISCLAIMER: THIS PAGE AS BEEN ARCHIVED AND IS NOT MAINTAINED ANYMORE]
+**[DISCLAIMER: THIS PAGE AS BEEN ARCHIVED AND IS NOT MAINTAINED ANYMORE]**
+
+---
 
 The following points refer to tests done with the PS4 5.00 kernel on Orbital.
 
